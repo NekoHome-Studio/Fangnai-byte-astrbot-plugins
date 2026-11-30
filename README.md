@@ -7,7 +7,7 @@ Fangnai-byte 名下 AstrBot / DeepSeek Harness 相关插件与开发资料的索
 | 插件 | 说明 | 语言 | 版本 |
 | --- | --- | --- | --- |
 | [astrbot_plugin_group_log_archive](https://github.com/Fangnai-byte/astrbot_plugin_group_log_archive) | 群聊日志归档：分群按天导出聊天记录，支持图片保存、AI 命名、脱敏 | Python | 1.5.9 |
-| [astrbot_plugin_stardust_diary](https://github.com/Fangnai-byte/astrbot_plugin_stardust_diary) | 智能记忆：重要记忆长期保存，日常消息保留一天，按群隔离，按需注入上下文 | Python | 1.12.3 |
+| [astrbot_plugin_stardust_diary](https://github.com/Fangnai-byte/astrbot_plugin_stardust_diary) | 智能记忆：重要记忆长期保存，日常消息保留一天，按群隔离，按需注入上下文 | Python | 1.12.4 |
 | [astrbot_plugin_smart_reply](https://github.com/Fangnai-byte/astrbot_plugin_smart_reply) | 智能自动回复：指定群生效、群/用户黑白名单、频次粗筛 + 灰区语境判断、被无视自动降频 | Python | 2.2.0 |
 | [astrbot_plugin_full_prompt](https://github.com/Fangnai-byte/astrbot_plugin_full_prompt) | 修复唤醒词 / At 被剥离导致提交给 LLM 的提示词残缺的问题 | HTML | 1.5.12 |
 | [astrbot_plugin_speak_rank](https://github.com/Fangnai-byte/astrbot_plugin_speak_rank) | 群内发关键词即可查看本群发言排行：今日 / 本周（周一起）/ 累计 | Python | 1.2.2 |
