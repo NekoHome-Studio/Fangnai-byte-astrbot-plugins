@@ -11,7 +11,7 @@ Fangnai-byte 名下 AstrBot / DeepSeek Harness 相关插件与开发资料的索
 | [astrbot_plugin_smart_reply](https://github.com/Fangnai-byte/astrbot_plugin_smart_reply) | 智能自动回复：指定群生效、群/用户黑白名单、频次粗筛 + 灰区语境判断、被无视自动降频 | Python | 2.2.0 |
 | [astrbot_plugin_full_prompt](https://github.com/Fangnai-byte/astrbot_plugin_full_prompt) | 修复唤醒词 / At 被剥离导致提交给 LLM 的提示词残缺的问题 | HTML | 1.5.12 |
 | [astrbot_plugin_speak_rank](https://github.com/Fangnai-byte/astrbot_plugin_speak_rank) | 群内发关键词即可查看本群发言排行：今日 / 本周（周一起）/ 累计 | Python | 1.2.2 |
-| [astrbot_plugin_peak_whitelist0d00](https://github.com/Fangnai-byte/astrbot_plugin_peak_whitelist0d00) | 峰值时段白名单（0d00 版） | Python | 1.3.2 |
+| [astrbot_plugin_peak_whitelist0d00](https://github.com/Fangnai-byte/astrbot_plugin_peak_whitelist0d00) | 准入名单：只让名单里的群、名单里的人触发机器人，没有时间限制（2.0 去掉了 1.x 的时段限制） | Python | 2.0.0 |
 | [astrbot_plugin_qzone_publish](https://github.com/Fangnai-byte/astrbot_plugin_qzone_publish) | 用 `/说说 内容` 直接在 QQ 空间发一条说说 | Python | 0.4.1 |
 | [astrbot_plugin_ds_status](https://github.com/Fangnai-byte/astrbot_plugin_ds_status) | 订阅状态页 RSS，有新动态推送到 QQ | Python | 0.3.0 |
 | [astrbot_plugin_daily_weather](https://github.com/Fangnai-byte/astrbot_plugin_daily_weather) | 每日天气：定时推送天气预报卡片，和风天气优先，没配 Key 自动用免密钥的 Open-Meteo | Python | 1.5.0 |
