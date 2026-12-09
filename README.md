@@ -22,7 +22,7 @@ Fangnai-byte 名下 AstrBot / DeepSeek Harness 相关插件与开发资料的索
 | [astrbot_plugin_lingqian](https://github.com/Fangnai-byte/astrbot_plugin_lingqian) | 六十甲子灵签：抽一支，出签条图（竖排签诗、签号、朱印），附签诗、卦头故事和一句白话 | Python | 0.6.4 |
 | [astrbot_plugin_keyword_reply](https://github.com/Fangnai-byte/astrbot_plugin_keyword_reply) | 关键词自动回复：监测到指定内容就发送指定内容，支持包含 / 精确 / 正则匹配、文本与图片回复、冷却时间防刷屏 | Python | 1.2.1 |
 | [dsh-deepspace-theme](https://github.com/Fangnai-byte/dsh-deepspace-theme) | DeepSeek Harness Web GUI 的 deepspace 玻璃拟态主题 | JavaScript | 0.1.0 |
-| [astrbot_plugin_refusal_guard](https://github.com/Fangnai-byte/astrbot_plugin_refusal_guard) | 违禁词在进入上下文之前就剥掉，词表没收录的词导致拒答时把那条消息掩成占位符 | Python | 0.1.0 |
+| [astrbot_plugin_refusal_guard](https://github.com/Fangnai-byte/astrbot_plugin_refusal_guard) | 违禁词在进入上下文之前就剥掉，词表没收录的词导致拒答时把那条消息掩成占位符 | Python | 0.1.1 |
 | [dsh-refusal-guard](https://github.com/Fangnai-byte/dsh-refusal-guard) | DeepSeek Harness 版：挂 agent/pre-step，违禁词在进入这一轮之前换成占位符，掩码结果会落盘 | JavaScript | 0.2.0 |
 
 ## 开发资料
